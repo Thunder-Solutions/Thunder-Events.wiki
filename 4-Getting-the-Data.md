@@ -20,7 +20,7 @@ const locations = await ThunderEvents.getLocations()
 
 This returns some more complex information about the times provided in your `guide.events` field.
  - interval
-    - This may be one of 15, 30, or 60.  The interval is the lowest number of minutes between two times, from the provided events.
+    - This may be one of 15, 30, or 60.  The interval is the lowest number of minutes between any of the times, from the provided events.
  - days
     - This is an object with date strings as keys, and arrays of date objects as values.  These are NOT the beginning and end times of the events, but rather every time at the aforementioned interval between the earliest event of the day and the latest event of the day.  This is used internally to populate the time headers on the schedule component.  Note that the `rollOverTime` field may impact which list these dates are added to.
 ```js
