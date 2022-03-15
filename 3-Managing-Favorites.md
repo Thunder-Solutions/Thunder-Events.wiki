@@ -28,3 +28,14 @@ ThunderEvents.init(async () => {
   }
 })
 ```
+
+## Manually Calling Actions
+
+Sometimes you may want an external user interaction to trigger an addition or removal to the favorites.  Simply call them as methods on the main exported object.
+```js
+ThunderEvents.addFavorite()
+ThunderEvents.removeFavorite()
+ThunderEvents.getFavorites()
+```
+
+
