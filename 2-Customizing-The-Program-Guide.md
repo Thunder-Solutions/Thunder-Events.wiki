@@ -43,7 +43,7 @@ The `guide.rollOverTime` field expects a string conforming to HH:mm AM/PM for 12
 
 ## Floor Plan
 
-It's also possible to allow your venue's floor plan to be available in the same place as your schedule.  In fact, it can even become interactive, making each area clickable and even marking parts of the map when navigating around.  To enable this feature, use the `guide.floorPlan` field.
+It's also possible to allow your venue's floor plan to be available in the same place as your schedule.  In fact, it has the potential to become interactive, making each area clickable and even marking parts of the map when navigating around.  To enable this feature, use the `guide.floorPlan` field.
 
 This one requires a few subfields.  Make sure your venue has a name in the `title` field, point to your image file's URL in the `imgSrc` field, and specify the original dimensions with `dimensions.height` and `dimensions.width`.
 
