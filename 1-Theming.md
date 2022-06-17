@@ -10,6 +10,7 @@ As briefly stated in the set-up information, there are various CSS properties wh
 /* general fonts */
 --font: inherit;
 --font-secondary: var(--font);
+--font-size: 1rem; /* This sizes everything relatively */
 
 /* specific fonts */
 --font-header: var(--font);
